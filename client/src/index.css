@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:wght@400;600&display=swap');
+@import "tailwindcss";
+
+*{
+   font-family: "Outfit","Poppins", sans-serif;
+}
+@layer base{
+   button{
+      @apply cursor-pointer;
+   }
+   input:not([type='checkbox']){
+      @apply outline-none focus:ring border border-gray-300 focus:ring-blue-400 focus:border-blue-400 rounded-lg;
+   }
+   textarea{
+      @apply outline-none focus:ring border border-gray-300 focus:ring-blue-400 focus:border-blue-400 rounded-lg;
+   }
+}
